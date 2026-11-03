@@ -5,7 +5,7 @@ import { ArrowUpRight } from 'lucide-react';
 
 const previous = [
   'robotics research @ stanford',
-  'research @ nasa',
+  'spaceflight research @ nasa',
   'stanford simr scholar',
 ];
 const awards = [
@@ -45,7 +45,7 @@ export default function Home() {
         <section className="intro entrance"><div className="intro-meta"><span>berkeley, california</span><span>personal site / 2026</span></div><h1>hey, i'm yash<span className="accent">.</span></h1><p className="intro-line">i'm an electrical engineering and computer sciences student at uc berkeley, interested in both software and hardware. i like the flexibility of software — being able to build, test, and iterate on ideas quickly — and the challenge of hardware, where those ideas have to work in the physical world. i'm especially interested in what happens when the two come together.</p><div className="intro-rule"><span>a little about me</span><span>↓</span></div></section>
         <div className="content entrance" id="about">
           <div className="primary-column">
-            <Section number="01" title="currently" items={['co-founder @ stealth', 'eecs @ uc berkeley']}/>
+            <Section number="01" title="currently" items={['co-founder @ stealth', 'robotics research @ bair', 'eecs @ uc berkeley']}/>
             <Section number="02" title="previously" items={previous}/>
             <section className="info-section interests-section"><div className="section-top"><span className="section-number">03</span><h2>interests</h2></div><div className="interest-group"><h3>technical</h3><p>robotics · machine learning · embedded systems · computer architecture · physical ai</p></div><div className="interest-group"><h3>nontechnical</h3><p>soccer · martial arts · magic</p></div></section>
           </div>
